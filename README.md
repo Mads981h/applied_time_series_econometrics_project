@@ -79,7 +79,7 @@ The original report's empirical analyses and other results are described for con
 - [Full notebook audit and limitations](docs/notebook-audit.md)
 - [Possible next implementation steps](docs/implementation-roadmap.md)
 
-**Repository remains private pending the portfolio-wide launch and final publication review.**
+**Repository is public.** The independent fictional demonstration and the original collaborative project are explicitly distinguished.
 
 
 ## The wider portfolio
@@ -90,4 +90,4 @@ This is one of four complementary case studies spanning **business analysis, dat
 
 [Business process automation](https://github.com/Mads981h/business-process-automation) · [Mixed-frequency volatility forecasting](https://github.com/Mads981h/mixed-frequency-volatility-modeling) · [State-space pairs trading](https://github.com/Mads981h/state-space-pairs-trading)
 
-All four projects are currently private while being reviewed for a coordinated launch.
+All four portfolio cases are publicly available; see the linked projects above.
