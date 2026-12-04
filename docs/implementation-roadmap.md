@@ -25,6 +25,6 @@ This is a **teaching demonstration**, not an implementation of the complete orig
 - In empirical work, the trading venue/instrument and tick-cleaning procedure mattered substantially.
 
 ## Co-authorship and publication
-The original work was **jointly prepared**. The report's cover and running headers disagree about the other author's surname; confirm the correct name and receive consent before adding original code/graphs or the full report. Never share original licensed tick data as part of this demo.
+The original work was **jointly prepared with Johannes Østergaard Andersen** (author-confirmed attribution). The repository owner has confirmed it may be publicly presented with that credit. The original source and figures are still excluded pending technical and data-rights review. Never redistribute original licensed tick data.
 
 *Current repository: original report-based case description + independently authored, tested exponential-trawl code. Unreviewed original shared notebook and licensed tick data remain excluded.*
