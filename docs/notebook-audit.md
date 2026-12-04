@@ -23,7 +23,7 @@ The notebook is an **exploratory research artifact**, not a clean, self-containe
 - One estimation alternative uses `deltas[1]` inside a loop over `delta`, making the sampling grid invariant to the intended delta. This requires review before quantitative estimation claims.
 - The notebook uses global variables and execution-order dependencies across cells, including reused `b`, `lambda`, jump lists and gridding parameters.
 - Two stored runs were interrupted, so the complete raw notebook **has not been verified by clean, sequential execution**.
-- The notebook contains co-developed university project material. Confirm coauthor permission and appropriate credit before posting original files, full figures or substantial original code.
+- The notebook contains collaborative university-project material. **Johannes Østergaard Andersen is credited as co-author**; the repository owner has confirmed the APTE project may be shared. Full original material still requires a separate content/data-license review before upload.
 
 ## What the new GitHub example does
 
@@ -49,7 +49,7 @@ Those values are **synthetic demonstrations**, not estimates from the original A
 
 ## Follow-on options
 
-1. Confirm with the coauthor before including any substantial original joint source.
+1. Preserve clear credit for **Johannes Østergaard Andersen** and review the original joint files for data licensing and publication suitability.
 2. Refactor and test a standalone **sup-Gamma** simulation.
 3. Add a carefully checked theoretical moment/ACF Monte Carlo, with more than one replication and well-defined sampling periods.
 4. Only then revisit moment-based parameter estimation with validated time units and denominators.
