@@ -1,34 +1,72 @@
 # Integer-Valued Modeling of High-Frequency Prices
-#### Applied Time Series Econometrics · Aarhus University · 2025
+### How can we distinguish fleeting market movements from persistent price changes?
 
-**Collaborative academic project:** a quantitative investigation of fleeting and persistent movements in high-frequency market prices.
+**Collaborative academic project · Applied Time Series Econometrics (APTE) · Aarhus University · 2025**  
+**Python · Lévy processes · Trawl processes · Simulation · Monte Carlo · Statistical diagnostics**
 
-## Problem → Method → Result
+> **The problem:** At high frequencies, observed financial prices include temporary microstructure effects as well as persistent changes. Standard continuous-price models can struggle to capture discrete signed jumps and their duration.
+>
+> **Our approach:** Study integer-valued processes built on a signed Poisson/Lévy basis and trawl functions, focusing on how transitory and permanent price components behave and how their parameters might be inferred.
 
-### The challenge
-Tick-level financial prices move in discrete increments, occur at irregular times and often show short-lived fluctuations associated with market microstructure. Smooth-price models can miss these effects.
+![Conceptual decomposition of transient and permanent price moves](figures/trawl_concept.svg)
 
-### Technical approach
-We investigated **integer-valued price processes** constructed from a Lévy basis and trawl processes to distinguish fleeting from permanent price movements.
+## 1. The original academic project
 
-The project considered **exponential, sup-Gamma and sup-GIG trawl functions** and combined:
-- theoretical cumulants and autocorrelation structures;
-- moment-based inference;
-- **Monte Carlo** assessment of parameter estimation;
-- empirical analysis of cleaned high-frequency trade data;
-- diagnostics of sensitivity to sampling frequency and exchange/instrument selection.
+The report investigated an integer-valued model with a **fleeting component `L(A_t)`** and a **permanent component `L(B_t)`**. The project combined mathematical derivation, analytical moments, Monte Carlo experiments and empirical analysis of high-frequency prices.
 
-### Findings and judgement
-Simulation results captured several expected properties, but **long-memory cases and parameter recovery were more difficult**. Empirical fit varied by instrument, trading venue and cleaning decisions. Some individual-stock samples produced boundary estimates for permanence, while alternative samples including E-mini futures gave more informative fits.
+| Element | Techniques used |
+|---|---|
+| Jump structure | Signed Poisson / Skellam-type jumps and a Lévy basis |
+| Dependence | Exponential, sup-Gamma and sup-GIG trawl functions |
+| Mathematical analysis | Mean, variance, autocorrelation and theoretical price dynamics |
+| Simulations | Discrete price paths and transient/permanent components |
+| Estimation | Investigations of moment-based parameter estimation |
+| Empirical assessment | Sensitivity to tick-data cleaning, sampling and instrument choices |
 
-**Practical conclusion:** The underlying data-generating process, market microstructure and cleaning choices can matter as much as model sophistication.
+**What we learned:** Model behaviour depended strongly on sample selection, parameter specification and data quality. The original report found that some simulations recovered theoretical dependence patterns, while parameter recovery, long-memory cases and empirical fits remained challenging.
 
-## What this demonstrates
-High-frequency data processing · Monte Carlo simulation · Statistical estimation · Data cleaning · Model limitations · Explaining ambiguous results
+These are **results from the original joint report**, not from the new script below.
 
-## Collaboration, ownership and status
-This was a **joint university project**. Before making the repository public or adding the original report, code or figures, the collaborator's preferred name and permission to share joint material should be confirmed. The scanned report has inconsistent co-author surnames between the cover and running header, so this README intentionally avoids guessing.
+## 2. A runnable Python example based on the original code
 
-This repository currently provides a **report-based case**, not a runnable reproduction. See [implementation roadmap](docs/implementation-roadmap.md). All research claims refer to the 2025 original project, not to new simulations.
+After reviewing the original exploratory notebook, I added a **new independently written, tested exponential-trawl demonstration**. It preserves the same core mathematical construction without copying the complete shared notebook or running its expensive time × event matrices.
 
-*Source: “Integer-valued modeling of high-frequency prices”, Applied Time Series Econometrics project (2025).*
+- [`src/exponential_trawl.py`](src/exponential_trawl.py) — signed Poisson events, fleeting and permanent price changes, theoretical moments and sample/theoretical ACF.
+- [`tests/test_exponential_trawl.py`](tests/test_exponential_trawl.py) — five tests.
+- [Exponential-trawl methodology](docs/exponential-trawl-method.md) — formulas, performance improvement and assumptions.
+- [Original notebook audit](docs/notebook-audit.md) — what the uploaded code contains and where it is exploratory or unfinished.
+
+### Run locally
+
+```bash
+python -m pip install -r requirements.txt
+python src/exponential_trawl.py --seed 42 --output figures/exponential_trawl_demo.svg
+python -m unittest discover -s tests -v
+```
+
+With the default artificial parameters and seed 42, the local run generated 402 signed Poisson events. The transient-component **observed** mean was −0.040 (theoretical 0.000), while observed variance was 0.735 (theoretical 0.758). These are **simulation outputs, not findings from the APTE report or real financial data**.
+
+### Why the implementation changed
+
+The exploratory notebook often evaluated every signed jump against every timestamp in large matrices; two stored runs were interrupted. This new script uses a signed event's **entry and expiry times** and a cumulative difference array, which is much lighter on memory for the exponential trawl.
+
+It currently **does not** reproduce the sup-Gamma/sup-GIG simulations, full moment-estimation exercises or the empirical results from the joint report.
+
+## 3. What this demonstrates
+
+- **Mathematical modelling:** connect a model's assumptions to an interpretable price decomposition.
+- **Programming:** translate stochastic-process definitions into executable simulation code.
+- **Performance engineering:** identify an expensive algorithm and implement a more efficient equivalent for the exponential case.
+- **Critical testing:** check model identities, reproducibility, parameter validity and theoretical moments.
+- **Research integrity:** distinguish an exploratory notebook, a new simulation and findings reported by the original study.
+
+## 4. Collaboration, provenance and publication status
+
+This was a **joint university project**. The new demonstration was written separately for portfolio purposes. The original notebook is deliberately **not uploaded unchanged**: it contains unfinished estimation work and expensive/previously interrupted cells, and its co-authorship and publication permissions should be confirmed first.
+
+The original report's empirical analyses and other results are described for context only. **This repository is not a full reproduction of the 2025 research.**
+
+- [Full notebook audit and limitations](docs/notebook-audit.md)
+- [Possible next implementation steps](docs/implementation-roadmap.md)
+
+**Repository remains private pending the portfolio-wide launch and final publication review.**
