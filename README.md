@@ -1,7 +1,9 @@
 # Integer-Valued Modeling of High-Frequency Prices
 ### How can we distinguish fleeting market movements from persistent price changes?
 
-**Collaborative academic project · Applied Time Series Econometrics (APTE) · Aarhus University · 2025**  
+**Collaborative academic project · Applied Time Series Econometrics (APTE) · Aarhus University · 2025**
+
+**Original project authors:** Mads Thomns Kristensen and **Johannes Østergaard Andersen** (author confirmation). The original report and joint source have not been republished.  
 **Python · Lévy processes · Trawl processes · Simulation · Monte Carlo · Statistical diagnostics**
 
 > **The problem:** At high frequencies, observed financial prices include temporary microstructure effects as well as persistent changes. Standard continuous-price models can struggle to capture discrete signed jumps and their duration.
@@ -62,7 +64,7 @@ It currently **does not** reproduce the sup-Gamma/sup-GIG simulations, full mome
 
 ## 4. Collaboration, provenance and publication status
 
-This was a **joint university project**. The new demonstration was written separately for portfolio purposes. The original notebook is deliberately **not uploaded unchanged**: it contains unfinished estimation work and expensive/previously interrupted cells, and its co-authorship and publication permissions should be confirmed first.
+This was a **joint university project with Johannes Østergaard Andersen**. Both original contributors are credited. The new demonstration was written separately for portfolio purposes. The original notebook is deliberately **not uploaded unchanged**: it contains unfinished estimation work and expensive/previously interrupted cells, and the original notebook has not yet been reviewed for publication as a complete codebase.
 
 The original report's empirical analyses and other results are described for context only. **This repository is not a full reproduction of the 2025 research.**
 
