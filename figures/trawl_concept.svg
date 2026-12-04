@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270">
+<title>Exponential trawl conceptual decomposition</title>
+<rect width="920" height="270" rx="14" fill="#ffffff"/>
+<text x="34" y="46" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#163a49">Integer-valued price changes: fleeting + permanent</text>
+<text x="34" y="72" font-family="Arial,sans-serif" font-size="14" fill="#56717b">Conceptual view — no actual financial data shown</text>
+<rect x="34" y="105" width="250" height="100" rx="12" fill="#eaf4f5" stroke="#bdd5dc"/>
+<text x="159" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#1e5460">L(Aₜ)</text>
+<text x="159" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#1e5460">Fleeting trawl component</text>
+<text x="159" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#38636b">Temporary signed jumps</text>
+<text x="303" y="162" font-family="Arial,sans-serif" font-size="30" fill="#365667">+</text>
+<rect x="344" y="105" width="250" height="100" rx="12" fill="#f3f5ef" stroke="#d3d9c0"/>
+<text x="469" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#57623e">L(Bₜ)</text>
+<text x="469" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#57623e">Permanent component</text>
+<text x="469" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#57623e">Accumulated signed jumps</text>
+<text x="614" y="162" font-family="Arial,sans-serif" font-size="30" fill="#365667">=</text>
+<rect x="655" y="105" width="231" height="100" rx="12" fill="#e9eef8" stroke="#bfcee8"/>
+<text x="770" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#284c7c">Pₜ</text>
+<text x="770" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#284c7c">Simulated price</text>
+<text x="770" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#284c7c">Integer-valued path</text>
+<text x="35" y="242" font-family="Arial,sans-serif" font-size="13" fill="#687b83">Source concept: APTE notebook. Visual created independently for this portfolio.</text>
+</svg>
