@@ -1,6 +1,8 @@
 # Integer-Valued Modeling of High-Frequency Prices
 ### How can we distinguish fleeting market movements from persistent price changes?
 
+![Automated Python tests](https://github.com/Mads981h/applied_time_series_econometrics_project/actions/workflows/python-tests.yml/badge.svg)
+
 **Collaborative academic project · Applied Time Series Econometrics (APTE) · Aarhus University · 2025**
 
 **Original project authors:** Mads Thomns Kristensen and **Johannes Østergaard Andersen** (author confirmation). The original report and joint source have not been republished.  
