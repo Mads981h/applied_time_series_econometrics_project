@@ -72,3 +72,14 @@ The original report's empirical analyses and other results are described for con
 - [Possible next implementation steps](docs/implementation-roadmap.md)
 
 **Repository remains private pending the portfolio-wide launch and final publication review.**
+
+
+## The wider portfolio
+
+**Numerical modelling and data quality:** simulate complex dynamics efficiently and critically examine whether assumptions match observed data.
+
+This is one of four complementary case studies spanning **business analysis, data analytics, process automation and quantitative modelling**.
+
+[Business process automation](https://github.com/Mads981h/business-process-automation) · [Mixed-frequency volatility forecasting](https://github.com/Mads981h/mixed-frequency-volatility-modeling) · [State-space pairs trading](https://github.com/Mads981h/state-space-pairs-trading)
+
+All four projects are currently private while being reviewed for a coordinated launch.
