@@ -56,6 +56,12 @@ The exploratory notebook often evaluated every signed jump against every timesta
 
 It currently **does not** reproduce the sup-Gamma/sup-GIG simulations, full moment-estimation exercises or the empirical results from the joint report.
 
+### Python-generated simulation output
+
+![Actual output from the standalone fictional exponential-trawl script](figures/exponential_trawl_demo.svg)
+
+*Generated directly by the checked-in Python demonstration (seed 42). The panels show a fictional price path, its fleeting component, and the sample versus theoretical exponential-trawl ACF. **Not a plot of real high-frequency market observations.***
+
 ## 3. What this demonstrates
 
 - **Mathematical modelling:** connect a model's assumptions to an interpretable price decomposition.
